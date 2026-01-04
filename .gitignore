@@ -1,0 +1,7 @@
+.env
+.env.*
+/var/cache/
+/var/log/
+/public/media/
+/vendor/
+/node_modules/
